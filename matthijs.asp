@@ -133,7 +133,7 @@ Response.Write vbCrLf & "<!-- PAGE BODY -->" & vbCrLf
 	Johanna (Heijns) vander Wilk.  Leen Ramp sent a copy of the copy to William Heyns 
 	which was used to confirm information collected by 
 	genealogy researcher Paul van Voorthuijsen in the Netherlands.  
-	Ellen Verhoeven sent the copy to Loren Heyns in November 2001.
+	Ellen Verhoeven sent the copy in November 2001.
 	
 	<!--
 	Ellen and Hans Verhoeven
