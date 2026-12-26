@@ -23,6 +23,16 @@
 	ul {
 	    padding-inline-start: 20px;
 	}
+	[data-family-tree] {
+	    display: block;
+	    height: min(720px, 80vh);
+	    margin: 14px 0 24px;
+	    overflow: hidden;
+	    background: #0c140f;
+	    border-radius: 14px;
+	}
+	[data-family-tree]:fullscreen {margin: 0; border-radius: 0;}
+	[data-family-tree] a {display: block; padding: 24px; color: #efd9a0;}
 </style>
 
 <!-- For Facebook -->
@@ -44,7 +54,10 @@
 <div class="content contentpadding">
 
 <h1 style="margin-bottom:0px">Heijns Family Tree</h1>
-<hr>
+
+<!-- The interactive tree from /tree/ (see tree/AGENTS.md, "Embedding"). The link shows if it can't be loaded. -->
+<div data-family-tree><a href="/tree/">Open the family tree</a></div>
+<script type="module" src="/tree/js/embed.js"></script>
 
 <!--
 Chris Heyns (South Africa)<br><br>
