@@ -19,7 +19,7 @@ Measured from the files in `gedcom/heijns/`. The expected counts are also in `tr
 
 | File | People | In the largest connected family | With a birth year | No birth or death year | Birth years |
 |---|---|---|---|---|---|
-| Heijns4 (default) | 496 | 479 | 296 | 189 | 1500–2005 |
+| Heijns4 (default) | 498 | 481 | 298 | 189 | 1500–2005 |
 | Heijns3 | 403 | 385 | 234 | 165 | 1620–2005 |
 | Heijns2 | 385 | 369 | 221 | 159 | 1646–2005 |
 | Heijns1 | 380 | 364 | 216 | 159 | 1646–1995 |
