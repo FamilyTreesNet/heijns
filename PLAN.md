@@ -25,6 +25,9 @@ Measured from the files in `gedcom/heijns/`. The expected counts are also in `tr
 | Heijns1 | 380 | 364 | 216 | 159 | 1646–1995 |
 | Gerrit-Heyns | 264 | 264 | 124 | 138 | 1824–1995 |
 | Heyns-Smets | 275 | 273 | 83 | 127 | 1494–1736 |
+| heynlen | 16 | 16 | 14 | 2 | 1673–1748 |
+
+heynlen is only on [its own page](heynlen/), which it was made from, and in the tree's dropdown only there (`data-unlisted` in `tree/index.html`), since nothing links that family to this one.
 
 - **Loops:** only Heyns-Smets has any (3). In the others, every relationship can be drawn without lines crossing.
 - **Missing dates:** about 40% of people in Heijns4 have none.
